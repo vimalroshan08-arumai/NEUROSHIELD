@@ -1,0 +1,16 @@
+.page-shell {
+  padding: 2rem 1rem;
+}
+
+@media (min-width: 768px) {
+  .page-shell {
+    padding: 2.5rem 1.5rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-shell {
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+}

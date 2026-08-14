@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEUROSHIELD | Secure Access</title>
+    <link rel="stylesheet" href="./neuroshield-frontend/css/variables.css" />
+    <link rel="stylesheet" href="./neuroshield-frontend/css/reset.css" />
+    <link rel="stylesheet" href="./neuroshield-frontend/css/global.css" />
+    <link rel="stylesheet" href="./neuroshield-frontend/css/forms.css" />
+    <link rel="stylesheet" href="./neuroshield-frontend/css/components.css" />
+    <link rel="stylesheet" href="./neuroshield-frontend/css/responsive.css" />
+  </head>
+  <body class="login-body">
+    <main class="login-shell">
+      <section class="login-panel">
+        <div class="brand-block">
+          <div class="brand-lock">N</div>
+          <div>
+            <p class="eyebrow">Predictive Cyber Defense</p>
+            <h1>NEUROSHIELD</h1>
+          </div>
+        </div>
+
+        <div class="login-copy">
+          <p>Prevent the next attack stage, not just detect the current one.</p>
+        </div>
+
+        <form id="signin-form" novalidate class="auth-form">
+          <div class="field-group">
+            <label for="signin-email">Work email</label>
+            <input id="signin-email" type="email" autocomplete="username" required />
+          </div>
+
+          <div class="field-group">
+            <label for="signin-password">Password</label>
+            <input id="signin-password" type="password" autocomplete="current-password" required />
+          </div>
+
+          <button type="submit" class="button primary wide">Sign in securely</button>
+          <div id="signin-error" class="form-error" role="alert" aria-live="polite"></div>
+        </form>
+      </section>
+
+      <aside class="login-side-panel">
+        <div class="status-pill success">Zero-Trust Active</div>
+        <h2>Create an account</h2>
+
+        <form id="signup-form" novalidate class="auth-form">
+          <div class="field-group">
+            <label for="signup-name">Full name</label>
+            <input id="signup-name" type="text" autocomplete="name" required />
+          </div>
+
+          <div class="field-group">
+            <label for="signup-email">Work email</label>
+            <input id="signup-email" type="email" autocomplete="email" required />
+          </div>
+
+          <div class="field-group">
+            <label for="signup-password">Password</label>
+            <input id="signup-password" type="password" autocomplete="new-password" required />
+          </div>
+
+          <button type="submit" class="button secondary wide">Create account</button>
+          <div id="signup-error" class="form-error" role="alert" aria-live="polite"></div>
+          <div id="signup-success" class="form-success" role="status" aria-live="polite"></div>
+        </form>
+      </aside>
+    </main>
+
+    <script type="module" src="./index.js"></script>
+  </body>
+</html>
